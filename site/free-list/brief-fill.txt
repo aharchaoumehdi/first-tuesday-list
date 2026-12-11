@@ -1,10 +1,10 @@
-FIRST TUESDAY BRIEF — Wednesday 2026-12-09 (Dec 1, 2026 sale), as text
-Built 2026-12-09 from the site's data. This is free-list/brief.html in plain text, for checking it.
+FIRST TUESDAY BRIEF — Wednesday 2026-12-16 (Dec 1, 2026 sale), as text
+Built 2026-12-10 from the site's data. This is free-list/brief.html in plain text, for checking it.
 Nothing is pasted anywhere: Claude's Wednesday review approves brief.html and the run emails it to every subscriber.
 
 [SUBJECT]                  Jan 5 list is building
 [PREVIEW TEXT]             572 properties go to auction Dec 1. What changed, four to start with.
-[ISSUE DATE]               DEC 9
+[ISSUE DATE]               DEC 16
 [HEADLINE]                 JAN 5 LIST IS BUILDING
 [LEDE]                     The Dec 1 sale is over. Notices for the Jan 5 sale are being filed now; the spreadsheet and map switch to them as soon as the first list is ready.
 [ON THE LIST]              572
